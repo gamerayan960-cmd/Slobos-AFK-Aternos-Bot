@@ -7,7 +7,7 @@
   },
   "server": {
     "ip": "farmonamc.aternos.me",
-    "port": :,
+    "port": :"58803",
     "version": "",
     "try-creative": true
   },
